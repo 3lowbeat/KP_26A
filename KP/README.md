@@ -170,15 +170,15 @@ $$
 
 ### 10.1. Файл `KP.c`
 
-![](schemes\КP.png)
+![](schemes/KP.png)
 ### 10.2. Файл `menu.c`
-![](schemes\menu.png)
+![](schemes/menu.png)
 ### 10.3. Файл `file_processing.c`
-![](schemes\file_processing.png)
+![](schemes/file_processing.png)
 ### 10.4. Файл `calculations.c`
-![](schemes\calculations.png)
+![](schemes/calculations.png)
 ### 10.5. Файл `statistics.c`
-![](schemes\statistics.png)
+![](schemes/statistics.png)
 ## 11. Контрольный пример
 
 Ручной расчёт:
