@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="KP/KP.vcxproj" Id="253a043f-22fd-48f7-ba78-17d80c6c8de9" />
+</Solution>
